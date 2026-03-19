@@ -10,7 +10,7 @@ const EXPERIENCE = [
     period: "2025–",
     location: "Hong Kong",
     description:
-      "B2B digital marketplace connecting LATAM/European importers with Chinese & US suppliers. Structured funding with Y Combinator SAFE instruments. Built supplier networks across 3 continents.",
+      "B2B digital marketplace connecting LATAM/European importers with Chinese & US suppliers. Built supplier networks across 3 continents.",
     tags: ["B2B Marketplace", "Cross-border", "SAFE Fundraising"],
   },
   {
@@ -19,7 +19,7 @@ const EXPERIENCE = [
     period: "2025–",
     location: "Argentina",
     description:
-      "BCRA-licensed payment services provider (PSPCP #34.732). Developed an internal compliance software system for regulatory reporting regimes (Régimen Informativo) entirely through vibe-coding — no technical team. Designed payment infrastructure for Argentine businesses navigating complex currency controls.",
+      "BCRA-licensed payment services provider (PSPCP #34.732). Designed payment infrastructure for Argentine businesses navigating complex currency controls.",
     tags: ["PSPCP License", "Compliance Software", "Vibe-coded"],
     highlight: true,
   },
@@ -29,7 +29,7 @@ const EXPERIENCE = [
     period: "2020–2025",
     location: "Córdoba, Argentina",
     description:
-      "Led global expansion generating multi-million dollar revenue across 15+ countries. Managed international contracts (FOB/CIF/DDP), trade finance, FX risk, and end-to-end supply chain infrastructure.",
+      "Argentine import company operating across LATAM, the US, and Europe. Managed international contracts (FOB/CIF/DDP), trade finance, FX risk, and end-to-end supply chain infrastructure. Structured entities in the US and UK to facilitate commercial operations. Responsible for all payments and international banking relationships.",
     tags: ["15+ Countries", "Trade Finance", "FX Risk"],
   },
   {
@@ -37,8 +37,9 @@ const EXPERIENCE = [
     role: "Co-Founder",
     period: "2017–2018",
     location: "Córdoba, Argentina",
-    description: null,
-    tags: ["Gastronomy", "First venture"],
+    description:
+      "My first venture — a burger and lomito joint in Córdoba. It worked. I just decided to take a different road.",
+    tags: ["Hamburguesas & Lomitos", "First venture"],
   },
 ];
 
@@ -146,7 +147,7 @@ const EDUCATION = [
   {
     title: "BA Business Administration",
     school: "Universidad Blas Pascal",
-    year: "2024",
+    year: "2025",
   },
   {
     title: "International Exchange (Scholarship)",
@@ -169,6 +170,8 @@ const INTERESTS = [
   "AI-assisted dev",
   "Corporate finance",
   "Blockchain infrastructure",
+  "Agentic commerce",
+  "Agentic payments",
 ];
 
 // ─── Hooks ──────────────────────────────────────────────────────────────────
@@ -454,8 +457,8 @@ export default function App() {
           <div className="hero-text">
             <p className="hero-tag">Fintech · Crypto · International Trade</p>
             <h1 className="hero-name">
-              Tomás Galarza{" "}
-              <em>Miani</em>
+              <em>Tomás</em>{" "}
+              Galarza Miani
             </h1>
             <p className="hero-desc">
               Entrepreneur who builds cross-border ventures from scratch.
@@ -465,7 +468,7 @@ export default function App() {
             </p>
             <div className="hero-links">
               <a
-                href="https://www.linkedin.com/in/tomas-galarza"
+                href="https://www.linkedin.com/in/tomas-galarza-270318250"
                 target="_blank"
                 rel="noreferrer"
               >
@@ -530,13 +533,14 @@ export default function App() {
               <div className="story-box">
                 <p className="story-label">The story</p>
                 <p className="story-text">
-                  Tapago is a BCRA-licensed payment services company (PSPCP
-                  #34.732) I co-founded to solve international payment friction
-                  for Argentine businesses. Without a technical team, I developed
-                  an internal compliance software system for regulatory reporting
-                  regimes (Régimen Informativo) entirely through AI-assisted
-                  vibe-coding — 7 modules, 19 database tables, production-ready.
-                  I didn't hire engineers. I became one.
+                  The idea for Tapago came from years in international trade —
+                  watching Argentine currency regulations create constant friction
+                  for businesses trying to operate globally. I handled everything
+                  personally: securing the BCRA license (PSPCP #34.732),
+                  negotiating with payment infrastructure providers, and building
+                  our own compliance software for regulatory reporting regimes
+                  (Régimen Informativo) from scratch. I didn't hire engineers.
+                  I became one.
                 </p>
               </div>
             </FadeIn>
@@ -627,7 +631,7 @@ export default function App() {
         <span>© 2025 Tomás Galarza Miani</span>
         <div className="footer-links">
           <a
-            href="https://www.linkedin.com/in/tomas-galarza"
+            href="https://www.linkedin.com/in/tomas-galarza-270318250"
             target="_blank"
             rel="noreferrer"
           >
